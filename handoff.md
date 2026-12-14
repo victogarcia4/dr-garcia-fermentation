@@ -1,5 +1,24 @@
 # Fermentation handoff · December 13, 2026
 
+## Six-lesson navigation · December 14, 2026
+
+[Production](https://dr-garcia-fermentation.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-fermentation) · [Release snapshot](https://6b2028cf6f29637029d6df2e--dr-garcia-fermentation.netlify.app/)
+
+[Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) lists five lessons including [DNA Replication](https://dr-garcia-dna-replication.netlify.app/). [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/) belongs to Chapter 3. Each lesson header links to the other five lessons and the Chapter 4 home. The current page is marked.
+
+The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The earlier master and web video are backed up locally under `production/cache/credit-update`. Audio and subtitle stream contents, frame counts and timing were checked against the originals. The current master and upload ZIP stay local. The repository contains the 720p web video and source.
+
+| Current file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `Video/Fermentation.mp4` | 174,535,695 | `941a07afcfb0e8862b37997456c19718c3c81ac327c2484eb01d1faa1b46dd8b` |
+| `app/media/fermentation.mp4` | 44,163,435 | `69f06d7e82270f2d4c8e548711c9084319dee5942e9ba552e0142164fdf62d4d` |
+
+The `fermentation-netlify.zip` archive was rebuilt and checked against the app files. Chrome checks covered link targets, keyboard focus, a 320 to 1366 pixel viewport range, 200% text, extra letter spacing and high contrast. Human review of the science, speech, captions, screen reader behavior and physical mobile devices remains open.
+
+## Previous releases
+
+The following records describe earlier versions. Use the file sizes, checksums and navigation above for this release.
+
 ## Chapter 4 update · December 14, 2026
 
 [Production](https://dr-garcia-fermentation.netlify.app/) · [Verified deployment](https://6b202261bd352c349b367928--dr-garcia-fermentation.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-fermentation)
