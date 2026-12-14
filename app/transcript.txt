@@ -1,0 +1,79 @@
+FERMENTATION
+Created by Dr. Victor Garcia Martinez, MSN-FNP, RN
+Associate Professor
+Lone Star College-North Harris
+Narration by Kokoro (af_heart), US English
+
+00:00   Fermentation   /   Energy from glucose
+
+[Visual] A golden budding yeast cell floats above two teal, rod-shaped bacteria. Both can use fermentation.
+
+What makes yogurt tangy and bread dough rise?
+Bacteria and yeast can both get energy from sugar without using oxygen.
+The difference lies in what happens to the electrons, and to the carbon.
+
+00:13   Glycolysis   /   Cytosol
+
+[Visual] Six gold carbon markers separate into two groups of three. The ATP count rises from two invested to four produced. Two blue carriers fill with light as they become NADH.
+
+Start with one glucose molecule. Each gold sphere represents a carbon atom.
+Glycolysis splits the six carbons into two molecules of pyruvate.
+The cell spends two ATP and makes four, for a net gain of two.
+Two molecules of NAD⁺ accept electrons, forming two NADH.
+
+00:33   Aerobic respiration   /   Oxygen as the final acceptor
+
+[Visual] A cutaway mitochondrion shows the folded inner membrane. Electrons move toward oxygen. Water forms and ATP appears. The typical human total is 30–32 ATP per glucose.
+
+With aerobic respiration, a human cell can extract much more energy from glucose.
+In mitochondria, electrons travel down a transport chain to oxygen, forming water.
+A proton gradient drives ATP synthesis.
+Including glycolysis, the total is about 30 to 32 ATP per glucose.
+
+00:54   Recycling NAD⁺   /   The electron carrier
+
+[Visual] A turquoise point moves from a blue NADH ring to a three-carbon pyruvate. An empty NAD⁺ ring and lactate remain.
+
+What happens if the respiratory chain cannot recycle NADH fast enough?
+Glycolysis needs a fresh supply of NAD⁺ to keep accepting electrons.
+Fermentation transfers electrons from NADH to an organic molecule, restoring NAD⁺.
+This lets glycolysis keep making ATP without oxygen.
+
+01:16   Lactic acid fermentation   /   Lactic acid bacteria and muscle
+
+[Visual] Two rod-shaped bacteria give way to two three-carbon groups. Both become lactate. The two carrier rings empty and no carbon dioxide separates.
+
+Some yogurt bacteria use a pathway called homolactic fermentation.
+Each pyruvate accepts electrons from NADH and becomes lactate.
+All six carbons remain in two lactate molecules. No carbon dioxide is released in this pathway.
+Lactic acid gives yogurt its tang. Human muscles can also form lactate, even when oxygen is available.
+
+01:41   Alcoholic fermentation   /   Baker’s yeast
+
+[Visual] Budding yeast cells give way to two pyruvates. Each loses one carbon as CO₂. The two remaining carbon pairs become ethanol and two NAD⁺ rings are restored.
+
+In baker’s yeast, the carbon takes a different route.
+Each pyruvate releases carbon dioxide, leaving a two-carbon molecule called acetaldehyde.
+Acetaldehyde accepts electrons from NADH and becomes ethanol, regenerating NAD⁺.
+One glucose yields two ethanol molecules and two carbon dioxide molecules. The gas makes bread dough rise.
+
+02:06   Anaerobic respiration   /   A different bacterial pathway
+
+[Visual] In a bacterial membrane, turquoise points move along a series of proteins toward nitrate. This chain works without oxygen.
+
+Does every cell without oxygen rely on fermentation?
+Some bacteria use an electron transport chain in their cell membrane, even without oxygen.
+In anaerobic respiration, a substance such as nitrate can accept the electrons instead.
+The energy yield varies with the organism and the electron acceptor.
+
+02:27   Compare the pathways   /   Per glucose molecule
+
+[Visual] Two lactate molecules on the left retain six carbons. Two ethanol molecules and two carbon dioxide molecules on the right also account for six. Both pathways give two net ATP from glycolysis.
+
+The two fermentation pathways shown here each yield two net ATP, all from glycolysis.
+Lactate retains three carbons. Ethanol retains two, and the third leaves as carbon dioxide.
+Yeast can also respire, and some bacteria make ethanol.
+To identify a pathway, ask where the electrons go and how the cell makes ATP.
+
+02:51   Closing credits
+[Visual] The campus logo and instructor portrait accompany the author details above. Molecular models use RCSB PDB structures.

@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fermentation · Dr. Garcia</title>
+    <meta
+      name="description"
+      content="Compare lactic acid and alcoholic fermentation in bacteria, muscle and yeast with aerobic and anaerobic respiration."
+    />
+    <meta name="theme-color" content="#071425" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="assets/lsc-brand.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="assets/lsc-accessibility.js"
+      data-storage-key="fermentation-a11y-v1"
+    ></script>
+    <script defer src="data.js"></script>
+    <script defer src="study.js"></script>
+  </head>
+  <body class="lsc-product">
+    <a class="lsc-skip" href="#journey">Skip to animation</a>
+    <header>
+      <div class="wrap row">
+        <img src="mark.svg" width="54" height="54" alt="" />
+        <div class="grow">
+          <p class="eyebrow">Chapter 04 &nbsp; / &nbsp; Cellular metabolism</p>
+          <h1>Fermentation</h1>
+        </div>
+        <button id="script" class="plain" aria-haspopup="dialog">
+          Transcript
+        </button>
+        <button id="keys" class="plain" aria-haspopup="dialog">
+          Shortcuts
+        </button>
+        <button data-lsc-a11y-open hidden aria-haspopup="dialog">
+          Accessibility
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="journey" tabindex="-1">
+      <div class="layout">
+        <section class="viewer" aria-label="Narrated journey">
+          <video
+            id="film"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/cover.jpg"
+            aria-label="Fermentation, narrated in English"
+            src="media/fermentation.mp4"
+          >
+            <track
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/English.vtt"
+            />
+          </video>
+          <div id="still" hidden>
+            <img alt="" /><audio
+              id="listen"
+              controls
+              preload="none"
+              src="media/fermentation.mp4"
+              aria-label="Listen with chapter stills"
+            ></audio>
+          </div>
+          <div class="bar row">
+            <button id="watch" class="primary">Play journey</button>
+            <label
+              >Speed
+              <select id="rate" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option>0.75×</option>
+                <option selected>1×</option>
+                <option>1.25×</option>
+                <option>1.5×</option>
+                <option>2×</option>
+              </select></label
+            >
+            <button id="cc" aria-pressed="false" aria-label="English captions">
+              CC
+            </button>
+            <button id="motion" class="plain" aria-pressed="false">
+              Still frames
+            </button>
+          </div>
+          <div class="live">
+            <p class="eyebrow" id="where">Energy from glucose</p>
+            <p id="words">
+              What makes yogurt tangy and bread dough rise? Follow carbon and
+              electrons through two fermentation pathways.
+            </p>
+          </div>
+        </section>
+        <nav aria-label="Journey chapters" class="rail">
+          <div class="row">
+            <h2 class="grow">Chapters</h2>
+            <span class="duration">02:55</span>
+          </div>
+          <div id="chapters"></div>
+        </nav>
+      </div>
+      <noscript
+        ><p>
+          Use the video controls to play.
+          <a href="transcript.txt">Read the full transcript</a>. Interactive
+          activities require JavaScript.
+        </p></noscript
+      >
+      <section class="lab" aria-label="Study activities">
+        <div class="modes row">
+          <button aria-pressed="true" data-view="compare">
+            Compare pathways
+          </button>
+          <button aria-pressed="false" data-view="explore">
+            Explore structures
+          </button>
+          <button aria-pressed="false" data-view="case">What if…?</button>
+          <button aria-pressed="false" data-view="check">
+            Check understanding
+          </button>
+        </div>
+        <div id="compare">
+          <h2>Where do the electrons go?</h2>
+          <p>
+            Choose two pathways. Compare the final electron acceptor, the carbon
+            products and the ATP made per glucose.
+          </p>
+          <div class="pair">
+            <label>First pathway<select id="pathA"></select></label>
+            <label>Second pathway<select id="pathB"></select></label>
+          </div>
+          <p id="takeaway" role="status"></p>
+          <div class="pair" id="comparison"></div>
+          <p class="muted">
+            Each fermentation example starts with the standard glycolytic
+            pathway. Its two net ATP come from transferring phosphate directly
+            to ADP during glycolysis. Regenerating NAD⁺ lets that process
+            continue.
+          </p>
+          <a href="https://dr-garcia-cellular-respiration.netlify.app/"
+            >Review the Cellular Respiration animation</a
+          >
+        </div>
+        <div id="explore" class="pane" hidden>
+          <div>
+            <h2>Cells and molecules</h2>
+            <p class="muted">
+              Select a cell or molecule to find it in the animation.
+            </p>
+            <div id="structures" class="row"></div>
+            <div id="structureText" aria-live="polite"></div>
+          </div>
+          <div id="map">
+            <img id="anatomy" src="media/bacteria.jpg" alt="" />
+            <div id="pin" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div id="case" class="pane" hidden>
+          <div>
+            <h2>Change one condition</h2>
+            <label for="condition">Choose a scenario</label>
+            <select id="condition">
+              <option>NAD⁺ recycling stops</option>
+              <option>Yeast without oxygen</option>
+              <option>Bacteria use nitrate</option>
+            </select>
+            <p class="eyebrow">Starting point</p>
+            <p id="normal"></p>
+            <button class="review">Review the scene</button>
+          </div>
+          <div>
+            <h3 id="changed"></h3>
+            <p id="result" aria-live="polite"></p>
+            <audio
+              id="explain"
+              preload="none"
+              controls
+              aria-label="Condition explanation"
+            ></audio>
+            <p class="muted">Kokoro · af_heart · US English</p>
+          </div>
+        </div>
+        <div id="check" hidden>
+          <div class="row">
+            <h2 class="grow">Practice</h2>
+            <button id="reset">Start over</button>
+          </div>
+          <div id="practice"></div>
+          <p id="feedback" role="status"></p>
+          <div class="row">
+            <button class="primary" id="submit">Check answer</button
+            ><button id="revisit" hidden>Review the scene</button>
+          </div>
+        </div>
+      </section>
+      <details>
+        <summary>Fermentation, respiration and oxygen</summary>
+        <p>
+          <strong>Anaerobic</strong> means the process can proceed without
+          oxygen. An electron transport chain distinguishes respiration from the
+          two fermentation pathways here. Aerobic respiration uses oxygen at the
+          end of that chain. Some bacteria respire anaerobically with a
+          different acceptor, such as nitrate.
+        </p>
+        <p>
+          <strong>Organisms can use more than one route.</strong> Baker’s yeast
+          (<i>Saccharomyces cerevisiae</i>) is a fungus that can respire or
+          ferment. It can even ferment when oxygen is present. Some bacteria,
+          including <i>Zymomonas mobilis</i>, produce ethanol. Other bacteria
+          release a mixture of lactate and additional products. The two-ATP
+          total shown here applies to the illustrated pathways. Bacteria with
+          other routes can have different yields.
+        </p>
+        <p>
+          <strong>Lactate in muscle.</strong> At the pH of a muscle cell, almost
+          all lactic acid is present as lactate. Its formation regenerates NAD⁺
+          and can occur with oxygen present. Lactate can travel to other cells
+          and serve as fuel.
+        </p>
+        <p>
+          <strong>ATP estimates.</strong> The lecture materials use a
+          traditional 36 ATP estimate for aerobic respiration. The video uses
+          about 30–32 ATP in a human cell, accounting for different electron
+          shuttles and variation in coupling. This number does not describe
+          every microbe.
+        </p>
+      </details>
+      <details>
+        <summary>How to read the animation</summary>
+        <p>
+          Gold spheres count carbons. Blue rings represent NAD⁺, and a bright
+          center marks NADH. A moving turquoise point represents electron
+          transfer. White markers show reduction of the carbon skeleton. Red
+          spheres in CO₂ represent oxygen. The membrane scene uses amber points
+          for protons.
+        </p>
+        <p>
+          Cells, molecules and reactions are shown at different scales. Color,
+          speed, relative size, motion and the bacterial membrane complexes are
+          illustrative. The protein models use Cα coordinates from
+          <a href="https://www.rcsb.org/structure/1U0F"
+            >glucose phosphate isomerase</a
+          >,
+          <a href="https://www.rcsb.org/structure/1I0Z"
+            >human lactate dehydrogenase</a
+          >
+          and
+          <a href="https://www.rcsb.org/structure/4W6Z"
+            >yeast alcohol dehydrogenase</a
+          >. The human enzyme illustrates the type of reaction shared with
+          lactic acid bacteria.
+        </p>
+      </details>
+      <details>
+        <summary>Sources and downloadable materials</summary>
+        <p>
+          Course references include the Chapter 4 outline (§4.4), Cells and
+          Metabolism (p. 15, Fig. 3.16) and Hole’s Human Anatomy &amp;
+          Physiology, 15th edition (Chapter 4, slides 17–29).
+        </p>
+        <ul>
+          <li>
+            OpenStax Microbiology,
+            <a
+              href="https://openstax.org/books/microbiology/pages/8-3-cellular-respiration"
+              >8.3 Cellular Respiration</a
+            >
+            and
+            <a
+              href="https://openstax.org/books/microbiology/pages/8-4-fermentation"
+              >8.4 Fermentation</a
+            >
+          </li>
+          <li>
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11274880/"
+              >The Multiple Roles of Lactate in the Skeletal Muscle</a
+            >
+          </li>
+          <li>
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK562899/"
+              >American Academy of Microbiology on yeast</a
+            >
+            and
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6260413/"
+              >ethanol production in <i>Z. mobilis</i></a
+            >
+          </li>
+          <li>
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK26894/"
+              >Mitochondrial energy conversion</a
+            >
+            and
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/"
+              >ATP production and shuttle accounting</a
+            >
+          </li>
+        </ul>
+        <p>Narrated with Kokoro’s af_heart voice in US English.</p>
+        <div class="row">
+          <a download href="media/fermentation.mp4">Download MP4 (720p)</a
+          ><a download href="media/English.vtt">English captions</a
+          ><a href="transcript.txt">Descriptive transcript</a>
+        </div>
+      </details>
+    </main>
+    <footer class="lsc-credit-band">
+      <div class="wrap lsc-credit-row">
+        <div class="lsc-logo-space">
+          <img
+            src="assets/lsc-north-harris.png"
+            class="lsc-logo"
+            alt="Lone Star College-North Harris"
+          />
+        </div>
+        <img
+          class="lsc-author-photo"
+          src="assets/author-victor-garcia.png"
+          alt=""
+        />
+        <div class="lsc-credit-text">
+          <p>Created by</p>
+          <p class="lsc-credit-name">Dr. Victor Garcia Martinez, MSN-FNP, RN</p>
+          <p>Associate Professor</p>
+          <p>Lone Star College-North Harris</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <details>
+          <summary>Accessibility &amp; ADA support</summary>
+          <p>
+            This teaching resource is designed to support equitable access, with
+            WCAG 2.2 Level AA as its accessibility target. The Accessibility
+            controls let you adjust text size, spacing, contrast, link emphasis
+            and motion. You can also use your browser's zoom and assistive
+            technology.
+          </p>
+          <p>
+            If you encounter a barrier or need an alternative format, notify
+            your instructor and identify the affected page or activity. For
+            formal accommodations under the ADA or Section 504, contact
+            <a
+              href="https://www.lonestar.edu/accessibility-services-resources.htm"
+              >Lone Star College Accessibility Services and Resources</a
+            >. Accessibility preferences do not replace approved academic
+            accommodations.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="row">
+        <h2 id="dialogtitle" class="grow"></h2>
+        <button id="close" autofocus>Close</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>
