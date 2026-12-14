@@ -1,5 +1,15 @@
 # Fermentation handoff · December 13, 2026
 
+## Chapter 4 update · December 14, 2026
+
+[Production](https://dr-garcia-fermentation.netlify.app/) · [Verified deployment](https://6b202261bd352c349b367928--dr-garcia-fermentation.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-fermentation)
+
+Share [Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) with students. The header now links to the chapter home and the other three lessons, including [DNA versus RNA](https://dr-garcia-dna-versus-rna.netlify.app/). The current lesson is marked. This release changes navigation only. The original animation and activities are unchanged.
+
+The Desktop folder is `Fermentation`. The refreshed local archive is `fermentation-netlify.zip`. The Netlify CLI published the app directory directly. Future Git pushes alone do not update this site. In Chrome, all four outgoing links and the four incoming routes worked by keyboard. Checked layouts at 320, 390, 768 and 1366 CSS pixels with default settings and with 200% text, expanded spacing and high contrast. Physical-device and assistive-technology review remain open.
+
+## Original production notes
+
 ## Release
 
 [Production](https://dr-garcia-fermentation.netlify.app/) · [Netlify deployment](https://6b1f41644e04fe548d1396d4--dr-garcia-fermentation.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-fermentation)
